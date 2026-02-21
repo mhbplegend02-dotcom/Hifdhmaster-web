@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+  background: #f4f6f8;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+#ayahText {
+  font-size: 24px;
+  margin: 20px 0;
+  direction: rtl;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 18px;
+  background: #2ecc71;
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
